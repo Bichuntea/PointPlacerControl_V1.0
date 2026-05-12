@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "Point Placer Control(PPC)",
+  "Description": "Point Placer Control(PPC): project DataTable driven point placement with bilingual UI, CSV import/export, scene selection measurement, and child actor hierarchy.",
+  "Category": "Editor",
+  "CreatedBy": "Bichuntea",
+  "Installed": false,
+  "CanContainContent": true,
+  "Modules": [
+    {
+      "Name": "PointPlacerControlEditor",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

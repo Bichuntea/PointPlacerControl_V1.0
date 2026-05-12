@@ -1,0 +1,4 @@
+Name,StaticMesh,Length,Width,Height
+P001,/Game/Meshes/SM_Column.SM_Column,1000,1000,3000
+P002,/Game/Meshes/SM_Box.SM_Box,800,800,2500
+P003,,600,600,1800
