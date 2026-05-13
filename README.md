@@ -14,10 +14,9 @@ If an older plugin exists under `<ProjectRoot>/Plugins/PointPlacerControl`, remo
 
 After installation:
 
-1. Right-click the `.uproject` and generate project files.
-2. Build `<ProjectName>Editor` through Visual Studio or VSCode.
-3. Open Unreal Engine and enable **Point Placer Control(PPC)**.
-4. Open the tool from **Window > Point Placer Control(PPC)**.
+1. The exe file can be directly loaded and run in specific project files. (Tested and approved in Unreal Engine 5.7)
+2. Open Unreal Engine and enable **Point Placer Control(PPC)**.T
+3. Open the tool from **Window > Point Placer Control(PPC)**.
 
 ## DataTables
 
